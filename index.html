@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 20th Birthday Bro!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="watermark">20</div>
+    <div class="balloon-container" id="balloons"></div>
+
+    <div class="page active" id="page1">
+        <h1 class="pop-up-text">Happy 20th Birthday Angga!</h1>
+        <p class="sub-text">It's your special day 😲😱🙀</p>
+        
+        <div class="cake-main-container">
+            <canvas id="fireworks-canvas"></canvas>
+            <svg width="200" height="240" viewBox="0 0 200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="96" y="40" width="8" height="35" rx="2" fill="#FFC107"/>
+                <path class="flame-svg" d="M100 15C100 15 105 25 105 30C105 35 95 35 95 30C95 25 100 15 100 15Z" fill="#FF9800"/>
+                <rect x="50" y="75" width="100" height="60" rx="8" fill="#6D4C41"/>
+                <path d="M50 83C50 78.5817 53.5817 75 58 75H142C146.418 75 150 78.5817 150 83V95C150 95 142.5 105 130 105C117.5 105 112.5 95 100 95C87.5 95 82.5 105 70 105C57.5 105 50 95 50 95V83Z" fill="#FDF9F1"/>
+                <rect x="30" y="130" width="140" height="80" rx="8" fill="#5D4037"/>
+                <path d="M30 138C30 133.582 33.5817 130 38 130H162C166.418 130 170 133.582 170 138V155C170 155 160 165 145 165C130 165 120 150 100 150C80 150 70 165 55 165C40 165 30 155 30 155V138Z" fill="#FDF9F1"/>
+                <ellipse cx="100" cy="215" rx="100" ry="10" fill="#E0E0E0"/>
+            </svg>
+        </div>
+
+        <button class="btn-next" onclick="goToPage('page2')">NEXT PAGE ⏭</button>
+    </div>
+
+    <div class="page" id="page2">
+        <h2>Take your present here!</h2>
+        <div class="media-grid">
+            <img src="foto1.jpg" alt="Foto Kenangan" class="media-slot">
+            <video class="media-slot" controls>
+                <source src="video1.mp4" type="video/mp4">
+            </video>
+        </div>
+        <button class="btn-next" onclick="goToPage('page3')">NEXT AGAIN ⏭</button>
+    </div>
+
+    <div class="page" id="page3">
+        <div class="letter-paper">
+            <div class="letter-content">
+                For Angga<br><br>
+                Cihuyyy, you’re already 20 now. Welcome officially to the 20s club Bagus Sangga Buana.<br><br>
+                You might feel like I’m acting weird, and honestly… yeah, ngl I feel the same writing this bro. But that's OKAY<br><br>
+                Happy 20th birthday, Guzz Angga. You’re getting older now, and I hope you grow into everything you’ve been hoping for. May Allah always protect you and bring happiness into your life, always.<br><br>
+                Thank u, I never planned to meet someone like you, but I’m glad I did. I might not know you that much, but I’m pretty sure you’re a strong, genuine, hilarious, kind, and goooood person. Life can be tough, but I trust you. You’re more than capable of handling it. Let me know if u need my hand.<br><br>
+Keep being you, Angga. Stay alive, bro, so we can wait for the next season of Spy x Family to come out wkwk<br><br>
+                Pin<br>
+                
+            </div>
+        </div>
+        <button class="btn-next" onclick="goToPage('page4')">ONE MORE ⏭</button>
+    </div>
+
+    <div class="page" id="page4">
+        <div class="final-text">"Old like gold, old like fossil"</div>
+        <img src="foto2.jpg" alt="Foto Penutup" class="final-photo">
+        <button class="btn-next btn-restart" onclick="goToPage('page1')">Balik lagi ke awal ↻</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
